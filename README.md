@@ -26,5 +26,6 @@ To make every game more diverse and engaging, the game supports custom scenarios
 
 **Download the game and view the guide:**
 https://t.me/+OAT89MRKWeJkODQ0
+https://github.com/mahdikhanbeigi/mafia/releases/download/v1.0.0/app-release.apk
 
 Share the game with your friends and enjoy even more exciting matches together!
